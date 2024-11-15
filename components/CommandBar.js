@@ -21,10 +21,7 @@ import homeIcon from '../public/static/icons/home.json'
 import articlesIcon from '../public/static/icons/articles.json'
 import projectsIcon from '../public/static/icons/projects.json'
 import talksIcon from '../public/static/icons/talks.json'
-import podcastsIcon from '../public/static/icons/podcasts.json'
-import investingIcon from '../public/static/icons/investing.json'
 import usesIcon from '../public/static/icons/uses.json'
-import reminderIcon from '../public/static/icons/reminder.json'
 
 export default function CommandBar(props) {
   const copyLinkRef = useRef()
@@ -35,10 +32,7 @@ export default function CommandBar(props) {
   const articlesRef = useRef()
   const projectsRef = useRef()
   const talksRef = useRef()
-  const podcastsRef = useRef()
-  const investingRef = useRef()
   const usesRef = useRef()
-  const reminderRef = useRef()
   const router = useRouter()
   const [showToast, setShowToast] = useState(false)
 
@@ -79,24 +73,6 @@ export default function CommandBar(props) {
           lottieRef={emailRef}
           style={iconSize}
           animationData={emailIcon}
-          loop={false}
-          autoplay={false}
-        />
-      ),
-    },
-    {
-      id: 'source',
-      name: 'View Source',
-      shortcut: ['s'],
-      keywords: 'view-source',
-      section: 'General',
-      perform: () =>
-        window.open('https://github.com/edmolima/edmolima.com', '_blank'),
-      icon: (
-        <Lottie
-          lottieRef={sourceRef}
-          style={iconSize}
-          animationData={sourceIcon}
           loop={false}
           autoplay={false}
         />
@@ -188,40 +164,6 @@ export default function CommandBar(props) {
       ),
     },
     {
-      id: 'podcasts',
-      name: 'Podcasts',
-      shortcut: ['g', 'c'],
-      keywords: 'go-podcasts',
-      section: 'Go To',
-      perform: () => router.push('/podcasts'),
-      icon: (
-        <Lottie
-          lottieRef={podcastsRef}
-          style={iconSize}
-          animationData={podcastsIcon}
-          loop={false}
-          autoplay={false}
-        />
-      ),
-    },
-    {
-      id: 'investing',
-      name: 'Investing',
-      shortcut: ['g', 'i'],
-      keywords: 'go-investing',
-      section: 'Go To',
-      perform: () => router.push('/investing'),
-      icon: (
-        <Lottie
-          lottieRef={investingRef}
-          style={iconSize}
-          animationData={investingIcon}
-          loop={false}
-          autoplay={false}
-        />
-      ),
-    },
-    {
       id: 'uses',
       name: 'Uses',
       shortcut: ['g', 'u'],
@@ -233,23 +175,6 @@ export default function CommandBar(props) {
           lottieRef={usesRef}
           style={iconSize}
           animationData={usesIcon}
-          loop={false}
-          autoplay={false}
-        />
-      ),
-    },
-    {
-      id: 'reminder',
-      name: 'Reminder',
-      shortcut: ['g', 'r'],
-      keywords: 'go-reminder',
-      section: 'Go To',
-      perform: () => router.push('/reminder'),
-      icon: (
-        <Lottie
-          lottieRef={reminderRef}
-          style={iconSize}
-          animationData={reminderIcon}
           loop={false}
           autoplay={false}
         />

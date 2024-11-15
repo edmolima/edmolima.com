@@ -22,20 +22,6 @@ export default function ListItem(props) {
       </ArticleItem>
     )
   }
-
-  // Podcasts
-  return (
-    <Item>
-      <Anchor href={props.href} target="_blank">
-        <Animation index={props.index}>
-          <Title>{props.title}</Title>
-          <IconContainer>
-            <i className="ri-arrow-right-up-line"></i>
-          </IconContainer>
-        </Animation>
-      </Anchor>
-    </Item>
-  )
 }
 
 function Animation(props) {

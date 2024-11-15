@@ -325,29 +325,6 @@ const categories = [
     ],
   },
   {
-    name: 'Finance',
-    items: [
-      {
-        title: 'Betterment',
-        description:
-          'My favorite investing platform, which consistently returns ~16% earnings.',
-        url: 'http://betterment.com/invite/edmolimabuenonetto',
-      },
-      {
-        title: 'Mint',
-        description:
-          'All my accounts are connected in one place, so I can see a big picture of everything.',
-        url: 'https://mint.com',
-      },
-      {
-        title: 'Coinbase',
-        description:
-          "I'm not obsessed with crypto, but I still have some small investments there. My portfolio is made of ETH, BTC, SOL, DOGE, and SHIB.",
-        url: 'https://coinbase.com/join/rocha_12',
-      },
-    ],
-  },
-  {
     name: 'Reading',
     items: [
       {
