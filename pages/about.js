@@ -5,7 +5,6 @@ import Image from 'next/image'
 import { parseISO, format, intervalToDuration } from 'date-fns'
 import Base from '../layouts/Base'
 import { ButtonPrimary } from '../components/ButtonPrimary'
-import Pronunciation from '../components/Pronunciation'
 import Toast from '../components/Toast'
 import stripHtml from '../lib/strip-html'
 import items from '../data/about'
@@ -56,9 +55,8 @@ function About(props) {
               '@bp2': { marginTop: '-6px' },
             }}
           >
-            <strong>Hey, I'm Edmo Lima</strong>
-            <Pronunciation /> I started as a software engineer back in 2010,
-            working with Flash.
+            <strong>Hey, I'm Edmo Lima</strong> I started as a software engineer
+            back in 2010, working with Flash.
           </Paragraph>
           <Paragraph>
             I'm the <strong>Software Engineer / Web Engineer</strong> at
