@@ -15,42 +15,47 @@ try {
 async function getData(id) {
   await jwt.authorize()
 
-  const result = await google.analyticsreporting('v4').reports.batchGet({
+  const analyticsData = google.analyticsdata('v4')
+  const propertyId = '9947637706'
+
+  const result = await analyticsData.runReport({
     auth: jwt,
+    property: `properties/${propertyId}`,
     requestBody: {
-      reportRequests: [
-        {
-          viewId: '19337095',
-          dateRanges: [{ startDate: '2009-07-02', endDate: 'today' }],
-          metrics: [{ expression: 'ga:pageviews' }],
-          dimensions: [{ name: 'ga:pagePath' }],
-          dimensionFilterClauses: [
+      dateRanges: [{ startDate: '2009-07-02', endDate: 'today' }],
+      metrics: [{ name: 'screenPageViews' }],
+      dimensions: [{ name: 'pagePath' }],
+      dimensionFilter: {
+        orGroup: {
+          filters: [
             {
-              filters: [
-                {
-                  operator: 'EXACT',
-                  dimensionName: 'ga:pagePath',
-                  expressions: [`/${id}`],
-                },
-                {
-                  operator: 'EXACT',
-                  dimensionName: 'ga:pagePath',
-                  expressions: [`/${id}/`],
-                },
-              ],
+              fieldName: 'pagePath',
+              stringFilter: {
+                matchType: 'EXACT',
+                value: `/${id}`,
+              },
+            },
+            {
+              fieldName: 'pagePath',
+              stringFilter: {
+                matchType: 'EXACT',
+                value: `/${id}/`,
+              },
             },
           ],
         },
-      ],
+      },
     },
   })
 
-  const totalWithoutTrailingSlash =
-    parseInt(result.data.reports[0].data.rows[0].metrics[0].values[0], 10) || 0
-  const totalWithTrailingSlash =
-    parseInt(result.data.reports[0].data.rows[1]?.metrics[0].values[0], 10) || 0
+  // Aggregate the results
+  const rows = result.data.rows || []
+  const totalViews = rows.reduce((total, row) => {
+    const value = parseInt(row.metricValues[0].value, 10) || 0
+    return total + value
+  }, 0)
 
-  return totalWithoutTrailingSlash + totalWithTrailingSlash
+  return totalViews
 }
 
 export default async function getViews({ query: { id } }, res) {
@@ -58,6 +63,7 @@ export default async function getViews({ query: { id } }, res) {
     const views = await getData(id)
     res.status(200).json({ views })
   } catch (e) {
+    console.error('Error fetching views:', e.message)
     res.status(500).json({ message: e.message })
   }
 }
