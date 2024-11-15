@@ -15,7 +15,7 @@ import downloadIcon from '../public/static/icons/download.json'
 
 export async function getStaticProps() {
   const meta = {
-    title: 'About //Edmo Lima',
+    title: 'About // Edmo Lima',
     description:
       'Edmo Lima is a Brazilian creator and software engineer. He currently lives in Berlin, Germany, where he works at OneFootball, building interactive and social experiences for football enthusiasts. His extensive career spans multiple roles, including leading engineering teams, speaking at conferences, and developing impactful applications. Previously, Edmo contributed to major companies and startups in Latin America, such as Nubank, Creditas, and Favo, showcasing a deep passion for technology and innovation.',
     tagline: 'Build. Inspire. Iterate.',
