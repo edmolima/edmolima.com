@@ -67,9 +67,9 @@ function About(props) {
             <strong>Berlin, Germany</strong> with my amazing wife.
           </Paragraph>
           <Paragraph>
-            <strong>I love dark mode</strong>, open source, and side projects.
-            When I'm not working, I like gym, watching movies, and{' '}
-            <strong>eating foods</strong>.
+            <strong>I love build beaultiful interfaces</strong>, open source,
+            and side projects. When I'm not working, I like gym, watching
+            movies, and <strong>eating foods</strong>.
           </Paragraph>
         </Section>
       </Container>
