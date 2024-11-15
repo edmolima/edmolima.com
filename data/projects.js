@@ -1,14 +1,41 @@
 const items = [
   {
-    year: '2023',
+    year: '2024',
     projects: [
       {
-        title: 'Resend',
-        description: 'Email for developers',
-        url: 'https://resend.com',
+        title: 'Rhyolite',
+        description: 'Creating next generation obsidian plugins.',
+        url: 'https://github.com/edmolima/rhyolite',
         active: true,
-        icon: 'resend',
-        stats: '100k+ users',
+        icon: 'rhyolite',
+      },
+      {
+        title: 'Alucard',
+        description: 'One simple white theme.',
+        url: 'https://github.com/edmolima/alucard',
+        active: true,
+        icon: 'alucard',
+      },
+      {
+        title: 'react-webext-template',
+        description:
+          'A simple scaffold to build browser extension with typescript',
+        url: 'https://github.com/edmolima/react-webext-template',
+        active: true,
+        icon: 'react-webext-template',
+      },
+    ],
+  },
+  {
+    year: '2019',
+    projects: [
+      {
+        title: 'awesome-backend-for-frontend',
+        description:
+          'A curated repository packed with a wealth of exemplary patterns, strategies, and best practices for building robust and efficient backends tailored specifically for frontend needs.',
+        url: 'https://github.com/edmolima/awesome-backend-for-frontend',
+        active: true,
+        icon: 'awesome-backend-for-frontend',
       },
     ],
   },
