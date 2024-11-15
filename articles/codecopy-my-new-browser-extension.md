@@ -23,7 +23,7 @@ With that in mind, I decided to create a browser extension that adds a copy to c
 
 At the moment I write this post, it works with GitHub, MDN, Gist, StackOverflow, StackExchange, npm, and even Medium.
 
-And if you want to add a new site, feel free to recommend it at github.com/zenorocha/codecopy :)
+And if you want to add a new site, feel free to recommend it at github.com/edmolima/codecopy :)
 
 ## Preview
 

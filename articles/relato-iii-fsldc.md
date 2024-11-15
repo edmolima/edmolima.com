@@ -38,7 +38,7 @@ No mesmo horário tinham palestras excelentes no outros auditórios, como a do 
 
 Pessoalmente acho que foi bem legal, o feedback depois da apresentação também foi positivo e acho que consegui passar minha ideia pro pessoal.
 
-Se você perdeu, pode ver os slides no endereço [labs.zenorocha.com/html5/slides](http://labs.zenorocha.com/html5/slides) (use as setas do teclado para passar de slide). E se você foi, outros feedbacks são muito bem-vindos nos comentários :)
+Se você perdeu, pode ver os slides no endereço [labs.edmolima.com/html5/slides](http://labs.edmolima.com/html5/slides) (use as setas do teclado para passar de slide). E se você foi, outros feedbacks são muito bem-vindos nos comentários :)
 
 ![](/static/img/tumblr/tumblr_lmk4bfWcMG1qe3219.jpg)
 

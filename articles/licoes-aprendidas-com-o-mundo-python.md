@@ -8,7 +8,7 @@ date: "2011-05-29"
 
 Eu adoro participar de eventos de tecnologia (você já deve ter percebido isso inclusive), uma das coisas que eu mais gosto é o contato com programadores de outras linguagens e que vivenciam filosofias completamente diferentes das suas.
 
-Apesar de não programar nada em **[Python](http://www.python.org/)**, já estive e ainda **[estou envolvido em alguns projetos em Python](https://github.com/zenorocha/beerblogging)**, e é engraçado ver como os pythonistas encaram as coisas de forma diferente na hora de resolver seus problemas.
+Apesar de não programar nada em **[Python](http://www.python.org/)**, já estive e ainda **[estou envolvido em alguns projetos em Python](https://github.com/edmolima/beerblogging)**, e é engraçado ver como os pythonistas encaram as coisas de forma diferente na hora de resolver seus problemas.
 
 <!-- more -->
 

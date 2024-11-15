@@ -23,14 +23,14 @@ A chamada Facebook Platform permite que você construa aplicativos para o próp
 
 - **[Authentication](http://developers.facebook.com/docs/authentication/)** - Permite incorporar à sua aplicação uma autenticação de login através da conta do próprio Facebook. Interage com a Graph API assim que a autenticação é concedida, oferecendo ao site todos os dados do usuário.
 
-Exemplo: https://graph.facebook.com/zenorocha
+Exemplo: https://graph.facebook.com/edmolima
 
 ```json
 {
   "id": "1021864713",
   "name": "Edmo Lima",
-  "link": "http://www.facebook.com/zenorocha",
-  "username": "zenorocha",
+  "link": "http://www.facebook.com/edmolima",
+  "username": "edmolima",
   "gender": "male",
   "locale": "en_GB"
 }
@@ -54,15 +54,15 @@ Este serviço de compartilhamentos de vídeos é outro que possui uma ótima doc
 
 - **[Moogaloop](http://vimeo.com/api/docs/moogaloop)** - É o estranho nome do video player do Vimeo, nessa API é possível configurar o player com as linguagens Javascript ou Actionscript 3.
 
-Exemplo: http://vimeo.com/api/v2/zenorocha/info.json
+Exemplo: http://vimeo.com/api/v2/edmolima/info.json
 
 ```json
 {
   "id":"6796565",
   "display_name":"Edmo Lima",
   "location":"Rio de Janeiro",
-  "url":"https://zenorocha.com",
-  "profile_url":"http://vimeo.com/zenorocha",
+  "url":"https://edmolima.com",
+  "profile_url":"http://vimeo.com/edmolima",
   "total_videos_liked":3
 }
 ```

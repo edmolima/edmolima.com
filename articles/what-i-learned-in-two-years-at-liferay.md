@@ -5,7 +5,7 @@ slug: what-i-learned-in-two-years-at-liferay
 date: "2014-07-09"
 ---
 
-Seems like yesterday when I decided to [move from this huge company based in Rio](https://zenorocha.com/tudo-novo-de-novo/) to this not-so-well-known company based in LA. That was not an easy decision,
+Seems like yesterday when I decided to [move from this huge company based in Rio](https://edmolima.com/tudo-novo-de-novo/) to this not-so-well-known company based in LA. That was not an easy decision,
 but I'm glad I made it.
 
 Now, two years after that day, here I am to share some of the things I learned.
@@ -58,7 +58,7 @@ The cool thing is that I'm just one leaf of that tree, there are many other leav
 
 Last year I went to Europe for couple presentations and ended up in a hospital in Madrid for 3 weeks. I got there alone and had many troubles to communicate since I don't speak Spanish very well and they didn't understand English or Portuguese at all.
 
-Fortunately, many of my coworkers from the Spain office went there to visit me. They were all very friendly, trying to entertain me all the time. They even brought my Macbook and a 3G USB modem, so I could "escape" from that situation using a computer (interesting fact: the [dracula theme](https://github.com/zenorocha/dracula-theme) was created in that hospital).
+Fortunately, many of my coworkers from the Spain office went there to visit me. They were all very friendly, trying to entertain me all the time. They even brought my Macbook and a 3G USB modem, so I could "escape" from that situation using a computer (interesting fact: the [dracula theme](https://github.com/edmolima/dracula-theme) was created in that hospital).
 
 During the second week there, I had to leave my room for 15 seconds and when I got back my computer and tablet were stolen.
 

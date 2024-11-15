@@ -11,7 +11,7 @@ export async function getStaticProps() {
   return {
     props: {
       title: 'Edmo Lima',
-      description: 'Obsessed with developer experience',
+      description: 'Obsessed to build products that people love.',
       image: '/static/images/home-bw.jpg',
     },
   }
@@ -27,8 +27,8 @@ export default function Index(props) {
         <meta content={title} property="og:title" />
         <meta content={description} name="description" />
         <meta content={description} property="og:description" />
-        <meta content="https://zenorocha.com" property="og:url" />
-        <meta content={`https://zenorocha.com${image}`} property="og:image" />
+        <meta content="https://edmolima.com" property="og:url" />
+        <meta content={`https://edmolima.com${image}`} property="og:image" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -46,9 +46,9 @@ export default function Index(props) {
               <h1>{title}</h1>
               <p>
                 <strong>
-                  Founder & CEO at{' '}
-                  <a href="https://resend.com" target="blank">
-                    Resend
+                  Software Engineer / Web Engineer at{' '}
+                  <a href="https://onefootball.com" target="blank">
+                    Onefootball
                   </a>
                 </strong>
                 <br />

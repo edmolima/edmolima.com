@@ -29,9 +29,9 @@ The best way to describe Alfred is: time saver. I use this as a Spotlight replac
 
 **Favorite workflows:**
 
-- [Search for domain availability](https://github.com/zenorocha/alfred-workflows/tree/f7aed82591a62e5abfa0b1f5b485459743932c7d#domainr-v121--download);
-- [Find processes by name and kill them](https://github.com/zenorocha/alfred-workflows/tree/f7aed82591a62e5abfa0b1f5b485459743932c7d#kill-process-v120--download);
-- [Get the current time of any city](https://github.com/zenorocha/alfred-workflows/tree/f7aed82591a62e5abfa0b1f5b485459743932c7d#timezones-v170--download);
+- [Search for domain availability](https://github.com/edmolima/alfred-workflows/tree/f7aed82591a62e5abfa0b1f5b485459743932c7d#domainr-v121--download);
+- [Find processes by name and kill them](https://github.com/edmolima/alfred-workflows/tree/f7aed82591a62e5abfa0b1f5b485459743932c7d#kill-process-v120--download);
+- [Get the current time of any city](https://github.com/edmolima/alfred-workflows/tree/f7aed82591a62e5abfa0b1f5b485459743932c7d#timezones-v170--download);
 
 ![Alfred](/static/img/posts/my-top-apps-for-2017/alfred.png)
 
@@ -135,7 +135,7 @@ Choosing a code editor is like adopting a religion for many developers. For me, 
 
 <img src="/static/img/posts/my-top-apps-for-2017/finance.jpeg" class="post-image-full" alt="Finance — Investments, Stocks, Transfers, and more">
 
-## [Betterment](http://betterment.com/invite/zenorochabuenonetto)
+## [Betterment](http://betterment.com/invite/edmolimabuenonetto)
 
 When I started to read books and educate myself about investments, I heard about this [epic 1 million dollars](http://longbets.org/362/) bet made by Warren Buffett. Basically, he said that by investing in a low-cost index fund, he could beat the gains earned by a portfolio of hedge funds over a 10-year period. There are still 2 years before this bet ends but, as I write this post, he's outperforming by 40%, which is crazy.
 That story taught me a lesson and that's how I got into Betterment. I put my money there 10 months ago and, despite some unexpected events like Brexit, it's going super well with 16% earnings.

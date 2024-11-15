@@ -42,7 +42,7 @@ O outro lançamento aconteceu durante a minha palestra, um projeto que [Bernard 
 
 ## FirefoxOS Hackathon
 
-No dia seguinte ao evento ainda rolou uma maratona de programação para FirefoxOS. Nós fomos lá, [desenvolvemos um app](http://github.com/zenorocha/firephoto/) e no fim ainda ganhamos um aparelho.
+No dia seguinte ao evento ainda rolou uma maratona de programação para FirefoxOS. Nós fomos lá, [desenvolvemos um app](http://github.com/edmolima/firephoto/) e no fim ainda ganhamos um aparelho.
 
 ![FirefoxOS](/static/img/posts/braziljs13-ffos.jpg)
 

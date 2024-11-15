@@ -17,11 +17,11 @@ export async function getStaticProps() {
   const meta = {
     title: 'About //Edmo Lima',
     description:
-      "Edmo Lima is a Brazilian creator and programmer. He currently lives in San Francisco, California, where he's the Founder & CEO at Resend. His lifelong appreciation for building software and sharing knowledge led him to speak in over 110 conferences worldwide. His passion for open source put him on the top 20 most active users on GitHub at age 22. Before moving to the US, Zeno developed multiple applications, mentored startups, and worked at major companies in Latin America, such as Globo and Petrobras.",
-    tagline: 'Create. Share. Repeat.',
+      'Edmo Lima is a Brazilian creator and software engineer. He currently lives in Berlin, Germany, where he works at OneFootball, building interactive and social experiences for football enthusiasts. His extensive career spans multiple roles, including leading engineering teams, speaking at conferences, and developing impactful applications. Previously, Edmo contributed to major companies and startups in Latin America, such as Nubank, Creditas, and Favo, showcasing a deep passion for technology and innovation.',
+    tagline: 'Build. Inspire. Iterate.',
     image: '/static/images/about-bw.jpg',
-    primaryColor: 'pink',
-    secondaryColor: 'purple',
+    primaryColor: 'blue',
+    secondaryColor: 'orange',
   }
 
   return { props: meta }
@@ -56,21 +56,20 @@ function About(props) {
               '@bp2': { marginTop: '-6px' },
             }}
           >
-            <strong>Hey, I'mEdmo Lima</strong>
+            <strong>Hey, I'm Edmo Lima</strong>
             <Pronunciation />I started as a software engineer back in 2009,
             working with Flash.
           </Paragraph>
           <Paragraph>
-            I'm the <strong>Founder & CEO</strong> at Resend. Before that, I was
-            a VP of Developer Experience at WorkOS and CPO at Liferay Cloud. I'm
-            originally from Brazil and now living in{' '}
-            <strong>San Francisco, California</strong> with my amazing wife and
-            beautiful daughter.
+            I'm the <strong>Software Engineer / Web Engineer</strong> at
+            Onefootball. Before that, I was a Staff Engineer at WorkOS and CPO
+            at Liferay Cloud. I'm originally from Brazil and now living in{' '}
+            <strong>Berlin, Germany</strong> with my amazing wife.
           </Paragraph>
           <Paragraph>
             <strong>I love dark mode</strong>, open source, and side projects.
-            When I'm not working, I like running, watching movies, and{' '}
-            <strong>eating cheese</strong>.
+            When I'm not working, I like gym, watching movies, and{' '}
+            <strong>eating foods</strong>.
           </Paragraph>
         </Section>
       </Container>
@@ -204,8 +203,8 @@ function About(props) {
         <meta content={title} property="og:title" />
         <meta content={stripHtml(description)} name="description" />
         <meta content={stripHtml(description)} property="og:description" />
-        <meta content="https://zenorocha.com/about" property="og:url" />
-        <meta content={`https://zenorocha.com${image}`} property="og:image" />
+        <meta content="https://edmolima.com/about" property="og:url" />
+        <meta content={`https://edmolima.com${image}`} property="og:image" />
       </Head>
 
       {renderIntro()}

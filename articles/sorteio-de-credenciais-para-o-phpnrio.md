@@ -29,7 +29,7 @@ Tudo bem, fique tranquilo que eu e o Suissa vamos sortear duas entradas \o/
 
 Para participar do sorteio basta tuitar:
 
-> **Quer ganhar uma entrada pro PHP’nRio? Então fica ligado que o @zenorocha e @osuissa vão sortear 2 ingressos \o/ Para participar dê RT**
+> **Quer ganhar uma entrada pro PHP’nRio? Então fica ligado que o @edmolima e @osuissa vão sortear 2 ingressos \o/ Para participar dê RT**
 
 O resultado sai dia 27 ok?
 

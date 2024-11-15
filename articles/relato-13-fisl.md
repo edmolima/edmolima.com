@@ -23,7 +23,7 @@ Nessa edição, houve a “inauguração” da primeira aldeia dedicada apenas a
 
 ![](/static/img/tumblr/tumblr_m8f79yX9Jf1qe3219.jpg)
 
-Esse dia foi basicamente dedicado para os preparativos da palestra do CEO e da minha. Inclusive, você pode encontrar os slides da minha [palestra](https://github.com/zenorocha/talks/tree/master/2012/fisl/).
+Esse dia foi basicamente dedicado para os preparativos da palestra do CEO e da minha. Inclusive, você pode encontrar os slides da minha [palestra](https://github.com/edmolima/talks/tree/master/2012/fisl/).
 
 E conferir o vídeo aqui:
 

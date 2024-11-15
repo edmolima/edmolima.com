@@ -60,7 +60,7 @@ Também muito descontraída foi a palestra do Max Odgen ([@maxogden](https://twi
 
 Mas antes disso, um pouco antes do final do segundo dia, teve minha a minha palestra. Depois de toda a odisséia para chegar ali, era chegada a hora de representar.
 
-Sala cheia, público super receptivo as brincadeiras e atentos ao conteúdo ([slides aqui](https://github.com/zenorocha/talks/tree/master/2012/jsconf/)).
+Sala cheia, público super receptivo as brincadeiras e atentos ao conteúdo ([slides aqui](https://github.com/edmolima/talks/tree/master/2012/jsconf/)).
 
 ![](/static/img/tumblr/tumblr_m4j90idYAt1qe3219.jpg)
 

@@ -31,7 +31,7 @@ Here's what worked for us:
 
 Back in 2009, I created an account on this new social media website called Twitter. There were a few months when I was posting every day, and there were a few months when I wasn't posting at all. I didn't have a strategy, I was just sharing whatever I was working on. After years of doing that, I built a following of 39.4k people. This came in handy when we were launching Resend.
 
-On January 4th, 2023 at 7:11 am PT, I published the [first tweet about Resend](https://twitter.com/zenorocha/status/1610655123063336961). This tweet had 999.3k views, 4,634 likes, 352 retweets, and 282 replies. I'm not a big LinkedIn user, but I did [post the same content there](https://www.linkedin.com/posts/zenorocha_personal-update-im-leaving-my-job-to-start-activity-7016420524977209344-qrUI), and it got 107,411 views, 1,378 likes, and 156 comments.
+On January 4th, 2023 at 7:11 am PT, I published the [first tweet about Resend](https://twitter.com/edmolima/status/1610655123063336961). This tweet had 999.3k views, 4,634 likes, 352 retweets, and 282 replies. I'm not a big LinkedIn user, but I did [post the same content there](https://www.linkedin.com/posts/edmolima_personal-update-im-leaving-my-job-to-start-activity-7016420524977209344-qrUI), and it got 107,411 views, 1,378 likes, and 156 comments.
 
 ![Tweet about Resend](/static/img/posts/lessons-learned-from-growing-a-6338-people-waitlist-in-7-weeks-3.jpg)
 
@@ -47,9 +47,9 @@ If you're not into social media, that's totally fine. There are many founders wh
 
 After the initial launch, it's important that you keep bringing new people to the waitlist. We did that by sharing our progress publicly.
 
-* **Tip #7 - Keep the momentum** - in order to keep people from the waitlist engaged, we started sending them emails about [company news](https://twitter.com/zenorocha/status/1620809395310583808) and [product updates](https://twitter.com/zenorocha/status/1618633776212631554). This was a great way to keep people interested in what we were doing.
-* **Tip #8 - Be personal** - one of the things that I learned with YC is that being vulnerable is not a demonstration of weakness. Being vulnerable shows that you're a human being too. People act like they know everything. In reality, we're all just trying to figure it out. So don't be afraid of [showing the behind-the-scenes](https://twitter.com/zenorocha/status/1612263110370549760).
-* **Tip #9 - Build with others** - as you start to share your journey, you'll start to get more people interested in what you're doing. Some of them might want to help you. In our case, that meant other companies building [integrations with our product](https://twitter.com/zenorocha/status/1621204586500591619). We also tried to respond to every single person who engaged with our content.
+* **Tip #7 - Keep the momentum** - in order to keep people from the waitlist engaged, we started sending them emails about [company news](https://twitter.com/edmolima/status/1620809395310583808) and [product updates](https://twitter.com/edmolima/status/1618633776212631554). This was a great way to keep people interested in what we were doing.
+* **Tip #8 - Be personal** - one of the things that I learned with YC is that being vulnerable is not a demonstration of weakness. Being vulnerable shows that you're a human being too. People act like they know everything. In reality, we're all just trying to figure it out. So don't be afraid of [showing the behind-the-scenes](https://twitter.com/edmolima/status/1612263110370549760).
+* **Tip #9 - Build with others** - as you start to share your journey, you'll start to get more people interested in what you're doing. Some of them might want to help you. In our case, that meant other companies building [integrations with our product](https://twitter.com/edmolima/status/1621204586500591619). We also tried to respond to every single person who engaged with our content.
 
 ![Email about Resend](/static/img/posts/lessons-learned-from-growing-a-6338-people-waitlist-in-7-weeks-4.jpg)
 

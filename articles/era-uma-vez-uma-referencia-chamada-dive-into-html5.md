@@ -16,7 +16,7 @@ Qual é a minha ideia?
 
 Propagar seu legado e levar esse material também para língua portuguesa. Por isso acabei de comprar o domínio [diveintohtml5.com.br](http://diveintohtml5.com.br/) e criei um repositório no github para armazenar essas traduções.
 
-[](https://github.com/zenorocha/diveintohtml5)[https://github.com/zenorocha/diveintohtml5](https://github.com/zenorocha/diveintohtml5)
+[](https://github.com/edmolima/diveintohtml5)[https://github.com/edmolima/diveintohtml5](https://github.com/edmolima/diveintohtml5)
 
 Todos estão convidados a participar desse projeto e por mais que o material seja grande, acredito que se todos nós contribuirmos com um pouco vamos conseguir.
 

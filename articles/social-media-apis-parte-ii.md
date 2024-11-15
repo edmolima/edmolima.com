@@ -38,7 +38,7 @@ Exemplo: https://api.foursquare.com/v2/users/self
     "contact": {
       "phone": "2181089727",
       "email": "zno.rocha@gmail.com",
-      "twitter": "zenorocha"
+      "twitter": "edmolima"
     },
     "badges": {
       "count": 3
@@ -73,7 +73,7 @@ Exemplo: http://api.twitter.com/1/users/show.json?screen_name=nomedousuario
 {
   "profile_background_color":"212629",
   "description":"web developer",
-  "screen_name":"zenorocha",
+  "screen_name":"edmolima",
   "geo_enabled":true,
   "profile_background_image_url":"http://goo.gl/oaies",
   "location":"Rio | Brasil",

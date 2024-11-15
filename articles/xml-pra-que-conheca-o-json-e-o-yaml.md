@@ -21,7 +21,7 @@ Vejamos, então, um exemplo de uma estrutura de dados usando **JSON**.
 ```json
 {
   "nome": "Edmo Lima - blog",
-  "url": "https://zenorocha.com",
+  "url": "https://edmolima.com",
   "posts": [
     {
       "titulo": "do it! - as simple as you can",
@@ -40,7 +40,7 @@ A mesma estrutura utilizando **YAML**:
 ```yml
 blog:
   nome: "Edmo Lima - blog"
-  url: "https://zenorocha.com"
+  url: "https://edmolima.com"
   post:
     titulo: "do it! - as simple as you can"
     data: "13/04/2011"
@@ -55,7 +55,7 @@ E agora compare-as com o formato **XML**:
 <?xml version="1.0" encoding="utf-8"?>
 <blog>
   <nome>Edmo Lima - blog</nome>
-  <url>http://blog.zenorocha.com</url>
+  <url>http://blog.edmolima.com</url>
   <post>
     <titulo>do it! - as simple as you can</titulo>
     <data>13/04/2011</data>

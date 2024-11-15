@@ -33,7 +33,7 @@ Falando em desempenho, o [Tiago Veloso](http://tiagoveloso.com/) fez uns teste
 
 E, por incrível que pareça, o Firefox se saiu bem melhor. Com ele a CPU ficou em 12-13% rodando bem fluido, enquanto que no Chrome ia lá pra 17% com 5 FPS ou menos.
 
-Mais detalhes [nesse post](http://www.facebook.com/zenorocha/posts/100363310073976) e nos screenshots abaixo:
+Mais detalhes [nesse post](http://www.facebook.com/edmolima/posts/100363310073976) e nos screenshots abaixo:
 
 Chrome: [](http://bit.ly/ocqYbp)[http://bit.ly/ocqYbp](http://bit.ly/ocqYbp) - [](http://bit.ly/nlI9fp)[http://bit.ly/nlI9fp](http://bit.ly/nlI9fp)
 Firefox: [](http://bit.ly/pELXgT)[http://bit.ly/pELXgT](http://bit.ly/pELXgT) - [](http://bit.ly/p85qkH)[http://bit.ly/p85qkH](http://bit.ly/p85qkH)

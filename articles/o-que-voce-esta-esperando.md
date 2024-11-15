@@ -24,7 +24,7 @@ E não existe nada de errado com isso. Querer um futuro melhor é requisito bás
 
 O fato é — a maior parte das pessoas tem a capacidade de reconhecer o que lhe incomoda, mas poucas tem a coragem e determinação suficiente para enfrentar esses desafios.
 
-> [A única coisa que impede você de alcançar alguma coisa, é você mesmo.](https://twitter.com/zenorocha/status/585254135206776832)
+> [A única coisa que impede você de alcançar alguma coisa, é você mesmo.](https://twitter.com/edmolima/status/585254135206776832)
 
 **Você quer mudar de emprego?** Então quais são as principais empresas que você gostaria de trabalhar? Quantas vezes você já entrevistou em cada uma delas? Que tipo de habilidade falta em você para entrar nessas empresas? Quais são os livros que você está lendo para preencher essa lacuna?
 

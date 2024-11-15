@@ -130,7 +130,7 @@ $.fn.myFunction = function() {
 };
 ```
 
-Por falar em plugins de jQuery, que tal ver uma implementação real usando a [versão em CoffeeScript](https://github.com/zenorocha/jquery-boilerplate/blob/master/plus/jquery.boilerplate.coffee) do [jQuery Boilerplate](http://jqueryboilerplate.com)? Se estiver interessado em mais exemplos de uso, confira o [site oficial](http://jashkenas.github.com/coffee-script/) e diverta-se.
+Por falar em plugins de jQuery, que tal ver uma implementação real usando a [versão em CoffeeScript](https://github.com/edmolima/jquery-boilerplate/blob/master/plus/jquery.boilerplate.coffee) do [jQuery Boilerplate](http://jqueryboilerplate.com)? Se estiver interessado em mais exemplos de uso, confira o [site oficial](http://jashkenas.github.com/coffee-script/) e diverta-se.
 
 ## E mais
 

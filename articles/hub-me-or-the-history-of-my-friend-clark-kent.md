@@ -59,7 +59,7 @@ But there wasn’t =/
 
 So he gave it up. Sad history, huh?
 
-Not anymore! Because now he met a project called [hub.me](http://github.com/zenorocha/hub.me/), where he shows all of his open source projects, organized by languages, with a simple and responsive layout made with HTML5 and CSS3 :)
+Not anymore! Because now he met a project called [hub.me](http://github.com/edmolima/hub.me/), where he shows all of his open source projects, organized by languages, with a simple and responsive layout made with HTML5 and CSS3 :)
 
 What a happy ending!
 
@@ -67,4 +67,4 @@ And that’s all folks, I hope you start using hub.me too :)
 
 ![](/static/img/tumblr/tumblr_luu36opVbK1qe3219.jpg)
 
-- [hub.me](http://github.com/zenorocha/hub.me/) #ftw
+- [hub.me](http://github.com/edmolima/hub.me/) #ftw

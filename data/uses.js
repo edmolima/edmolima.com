@@ -117,7 +117,7 @@ const categories = [
       {
         title: 'Alfred',
         description:
-          'My favorite Spotlight replacement with <a href="https://github.com/zenorocha/alfred-workflows" target="_blank">tons of workflows</a>.',
+          'My favorite Spotlight replacement with <a href="https://github.com/edmolima/alfred-workflows" target="_blank">tons of workflows</a>.',
         url: 'https://alfredapp.com',
       },
       {
@@ -234,8 +234,7 @@ const categories = [
       },
       {
         title: 'Infisical',
-        description:
-          'An open-source secrets manager for developers.',
+        description: 'An open-source secrets manager for developers.',
         url: 'https://infisical.com',
       },
       {
@@ -246,8 +245,7 @@ const categories = [
       },
       {
         title: 'Resend',
-        description:
-          'The new email API for developers.',
+        description: 'The new email API for developers.',
         url: 'https://resend.com',
       },
       {
@@ -333,7 +331,7 @@ const categories = [
         title: 'Betterment',
         description:
           'My favorite investing platform, which consistently returns ~16% earnings.',
-        url: 'http://betterment.com/invite/zenorochabuenonetto',
+        url: 'http://betterment.com/invite/edmolimabuenonetto',
       },
       {
         title: 'Mint',
