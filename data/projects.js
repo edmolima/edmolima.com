@@ -17,7 +17,7 @@ const items = [
         icon: 'alucard',
       },
       {
-        title: 'react-webext-template',
+        title: 'React Webext Template',
         description:
           'A simple scaffold to build browser extension with typescript',
         url: 'https://github.com/edmolima/react-webext-template',
@@ -30,7 +30,7 @@ const items = [
     year: '2019',
     projects: [
       {
-        title: 'awesome-backend-for-frontend',
+        title: 'Awesome Backend for Frontend',
         description:
           'A curated repository packed with a wealth of exemplary patterns, strategies, and best practices for building robust and efficient backends tailored specifically for frontend needs.',
         url: 'https://github.com/edmolima/awesome-backend-for-frontend',
