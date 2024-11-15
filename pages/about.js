@@ -40,7 +40,7 @@ function About(props) {
       <Container>
         <Section>
           <Image
-            alt="Zeno"
+            alt="Edmo"
             src="/static/images/avatar.jpg"
             width="336"
             height="336"
