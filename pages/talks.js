@@ -10,7 +10,7 @@ import items from '../data/talks'
 
 export async function getStaticProps() {
   const meta = {
-    title: 'Talks //Edmo Lima',
+    title: 'Talks // Edmo Lima',
     tagline: 'Confs. Meetups. Events.',
     image: '/static/images/talks-bw.jpg',
     primaryColor: 'purple',
@@ -22,7 +22,7 @@ export async function getStaticProps() {
 
 function Talks(props) {
   const renderFeatured = () => {
-    const featured = ['Epic Web Conf', 'Nordic.JS', 'SFHTML5']
+    const featured = ['FrontInFortaleza']
 
     return items
       .map(item => {
@@ -63,7 +63,8 @@ function Talks(props) {
   }
 
   const { title, image } = props
-  const description = `I went my first conference in 2010 and felt in love with <strong>sharing knowledge</strong> publicly. Since then, I traveled to <strong>11 countries</strong> and gave more than <strong>${getTotalTalks()} talks</strong>. Want me to speak at your event? Hit me up!`
+
+  const description = `I attended my first conference in 2010 and fell in love with sharing knowledge publicly. Since then, I’ve traveled to many places in Brazil and given more than <strong>${getTotalTalks()} talks</strong>. Want me to speak at your event? Hit me up!`
 
   return (
     <>

@@ -1,20 +1,52 @@
 const items = [
   {
-    year: '2024',
+    year: '2018',
     summary: '',
     talks: [
       {
-        title: 'Epic Web Conf',
-        url: 'https://www.epicweb.dev/talks',
-        cover: '/static/images/talk-epicweb.jpg',
-        date: '2024-04-10',
-        where: 'Park City, Utah - USA',
+        title: 'Front In Fortaleza 2018',
+        cover: '/static/images/talk-es6.jpg',
+        date: '2018-10-08',
+        where: 'Fortaleza, Brazil',
         presentations: [
           {
-            title: 'The Next Generation of Developer-First Products',
-            url: 'https://speakerdeck.com/edmolima/the-next-generation-of-developer-first-products',
-            video:
-              'https://www.epicweb.dev/talks/the-next-generation-of-developer-first-products',
+            title: 'Modern Frontend Architectures',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    year: '2016',
+    summary: '',
+    talks: [
+      {
+        title: 'Tech Talk Locaweb 2016',
+        url: 'https://www.epicweb.dev/talks',
+        cover: '/static/images/talk-es6.jpg',
+        date: '2016-05-26',
+        where: 'São Paulo, Brazil',
+        presentations: [
+          {
+            title: 'A little presentation of ES2015',
+            url: 'https://speakerdeck.com/devedmo/es2015',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    year: '2012',
+    summary: '',
+    talks: [
+      {
+        title: 'Comsolid Maracanaú',
+        cover: '/static/images/talk-es6.jpg',
+        date: '2018-10-08',
+        where: 'Maracana´¨, Brazil',
+        presentations: [
+          {
+            title: 'Html5 and Css3',
           },
         ],
       },
