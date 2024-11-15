@@ -21,7 +21,12 @@ export async function getStaticProps() {
 
 function Projects(props) {
   const renderFeatured = () => {
-    const featured = ['Rhyolite', 'Alucard', 'React Webext Template']
+    const featured = [
+      'Rhyolite',
+      'Alucard',
+      'React Webext Template',
+      'Retro Football',
+    ]
 
     return items
       .map(item => {

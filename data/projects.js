@@ -24,6 +24,13 @@ const items = [
         active: true,
         icon: 'react-webext-template',
       },
+      {
+        title: 'Retro Football',
+        description: 'A simple football zone to play retro football games',
+        url: 'https://github.com/edmolima/retro-football',
+        active: true,
+        icon: 'react-webext-template',
+      },
     ],
   },
   {
