@@ -57,7 +57,7 @@ function About(props) {
             }}
           >
             <strong>Hey, I'm Edmo Lima</strong>
-            <Pronunciation />I started as a software engineer back in 2009,
+            <Pronunciation /> I started as a software engineer back in 2010,
             working with Flash.
           </Paragraph>
           <Paragraph>
