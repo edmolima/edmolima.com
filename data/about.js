@@ -1,6 +1,6 @@
 const items = [
   {
-    jobTitle: 'Software Engineer / Web Developer / Frontend Engineer',
+    jobTitle: 'Software Engineer / Web Engineer',
     company: 'OneFootball',
     companyUrl: 'https://onefootball.com',
     startDate: '2023-02-01',
