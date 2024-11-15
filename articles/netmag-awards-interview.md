@@ -1,5 +1,5 @@
 ---
-title: "Zeno Rocha talks GitHub, Web Components and coding live on stage"
+title: "Edmo Lima talks GitHub, Web Components and coding live on stage"
 description: "Like his fellow nominees for Young Developer of the Year in the net awards 2014,
 BrazilianEdmo Lima may still be under 25 - but he's not wasted any time.
 Alongside his day job as a front-end engineer at Liferay, he's also the 22nd

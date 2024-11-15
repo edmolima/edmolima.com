@@ -11,7 +11,8 @@ const bytetalk = [
   },
   {
     date: '2021-08-11',
-    title: 'A/B Testing, Engineering Culture, and Developer Experience with Bruno Passos',
+    title:
+      'A/B Testing, Engineering Culture, and Developer Experience with Bruno Passos',
     url: 'https://youtu.be/YiW-OukfQWU',
   },
   {
@@ -110,7 +111,7 @@ const appearances = [
   },
   {
     date: '2021-02-09',
-    title: 'Zeno Rocha em Os Programadores',
+    title: 'Edmo Lima em Os Programadores',
     url: 'https://anchor.fm/osprogramadores/episodes/E27---Zeno-Rocha---Chief-Product-Officer-na-Liferay-Cloud-eqbe14',
     lang: 'pt-BR',
   },
@@ -147,7 +148,7 @@ const appearances = [
   },
   {
     date: '2020-04-22',
-    title: 'Zeno Rocha on The Mike Dominick Show',
+    title: 'Edmo Lima on The Mike Dominick Show',
     url: 'https://www.automator.show/14',
   },
   {
@@ -174,7 +175,7 @@ const appearances = [
   },
   {
     date: '2016-07-22',
-    title: 'Zeno Rocha no Dev Na Estrada',
+    title: 'Edmo Lima no Dev Na Estrada',
     url: 'https://devnaestrada.com.br/2016/07/22/entrevista-zeno-rocha.html',
     lang: 'pt-BR',
   },
