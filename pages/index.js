@@ -11,7 +11,7 @@ export async function getStaticProps() {
   return {
     props: {
       title: 'Edmo Lima',
-      description: 'Obsessed to build products that people love.',
+      description: 'Obsessed with building products that people love.',
       image: '/static/images/home-bw.jpg',
     },
   }
