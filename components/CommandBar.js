@@ -26,7 +26,6 @@ import usesIcon from '../public/static/icons/uses.json'
 export default function CommandBar(props) {
   const copyLinkRef = useRef()
   const emailRef = useRef()
-  const sourceRef = useRef()
   const homeRef = useRef()
   const aboutRef = useRef()
   const articlesRef = useRef()
