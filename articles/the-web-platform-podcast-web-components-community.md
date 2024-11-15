@@ -1,6 +1,6 @@
 ---
 title: "The Web Platform Podcast: Web Components Community"
-description: "Web Components are a set of emerging and rapidly changing technologies alter the way many developers are starting to build web applications. Zeno Rocha, a dominant force in the front end development community talks with hosts Erik Isaksen & Christian Smith on how developers can get started building with these technologies today..."
+description: "Web Components are a set of emerging and rapidly changing technologies alter the way many developers are starting to build web applications.Edmo Lima, a dominant force in the front end development community talks with hosts Erik Isaksen & Christian Smith on how developers can get started building with these technologies today..."
 link: "http://thewebplatform.libsyn.com/the-web-components-community-helpful-resources"
 nomore: true
 skip: true
