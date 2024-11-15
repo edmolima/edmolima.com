@@ -55,19 +55,27 @@ function About(props) {
               '@bp2': { marginTop: '-6px' },
             }}
           >
-            <strong>Hey, I'm Edmo Lima</strong> I started as a software engineer
-            back in 2010, working with Flash.
+            <strong>Hey, I'm Edmo Lima</strong>I began my journey as a software
+            engineer in 2009, starting with Flash and evolving into modern web
+            development.
           </Paragraph>
           <Paragraph>
-            I'm the <strong>Software Engineer / Web Engineer</strong> at
-            Onefootball. Before that, I was a Staff Engineer at WorkOS and CPO
-            at Liferay Cloud. I'm originally from Brazil and now living in{' '}
-            <strong>Berlin, Germany</strong> with my amazing wife.
+            Currently, I work as a <strong>Web Engineer</strong> at{' '}
+            <strong>OneFootball</strong>, where I help create interactive and
+            engaging digital experiences for football enthusiasts. Before that,
+            I held key engineering roles at <strong>Favo</strong>,{' '}
+            <strong>Creditas</strong>, and <strong>Nubank</strong>, driving
+            innovation and building scalable systems. Originally from Brazil, I
+            now call <strong>Berlin, Germany</strong> my home, where I live with
+            my amazing wife.
           </Paragraph>
           <Paragraph>
-            <strong>I love build beaultiful interfaces</strong>, open source,
-            and side projects. When I'm not working, I like gym, watching
-            movies, and <strong>eating foods</strong>.
+            I’m passionate about crafting{' '}
+            <strong>intuitive and beautiful interfaces</strong>, contributing to
+            open source, and exploring exciting side projects. Outside of work,
+            you’ll find me at the <strong>gym</strong>, watching{' '}
+            <strong>movies</strong>, or indulging in great <strong>food</strong>
+            .
           </Paragraph>
         </Section>
       </Container>

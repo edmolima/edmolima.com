@@ -10,7 +10,7 @@ export default function Footer() {
     },
     {
       title: 'Twitter',
-      url: 'https://twitter.com/soedmo_',
+      url: 'https://twitter.com/soedmo',
       icon: 'ri-twitter-line',
     },
     {
