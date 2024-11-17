@@ -21,8 +21,14 @@ export async function getStaticProps() {
   ]
 
   const featuredPosts = [
-    getPostBySlug('the-two-types-of-quality', featuredParams),
-    getPostBySlug('how-is-life-post-yc', featuredParams),
+    getPostBySlug(
+      'serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas',
+      featuredParams
+    ),
+    getPostBySlug(
+      'metodos-do-ciclo-de-vida-de-componentes-reactjs-um-mergulho-profundo',
+      featuredParams
+    ),
   ]
 
   return {
