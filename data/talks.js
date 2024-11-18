@@ -5,7 +5,7 @@ const items = [
     talks: [
       {
         title: 'Front In Fortaleza 2018',
-        cover: '/static/images/talk-es6.jpg',
+        cover: '/static/images/front-in-fortaleza.jpg',
         date: '2018-10-08',
         where: 'Fortaleza, Brazil',
         presentations: [
@@ -41,7 +41,7 @@ const items = [
     talks: [
       {
         title: 'Comsolid Maracanaú',
-        cover: '/static/images/talk-es6.jpg',
+        cover: '/static/images/html5-css3.jpg',
         date: '2018-10-08',
         where: 'Maracana´¨, Brazil',
         presentations: [
