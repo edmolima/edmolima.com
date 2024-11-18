@@ -55,7 +55,7 @@ function About(props) {
               '@bp2': { marginTop: '-6px' },
             }}
           >
-            <strong>Hey, I'm Edmo Lima</strong>I began my journey as a software
+            <strong>Hey, I'm Edmo Lima</strong> I began my journey as a software
             engineer in 2009, starting with Flash and evolving into modern web
             development.
           </Paragraph>
