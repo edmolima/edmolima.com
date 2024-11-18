@@ -25,10 +25,7 @@ export async function getStaticProps() {
       'serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas',
       featuredParams
     ),
-    getPostBySlug(
-      'metodos-do-ciclo-de-vida-de-componentes-reactjs-um-mergulho-profundo',
-      featuredParams
-    ),
+    getPostBySlug('high-order-components-para-iniciantes', featuredParams),
   ]
 
   return {
