@@ -32,14 +32,6 @@ const items = [
   },
   {
     jobTitle: 'Senior Frontend Developer',
-    company: 'Creditas',
-    companyUrl: 'https://creditas.com',
-    startDate: '2018-08-01',
-    endDate: '2019-11-01',
-    location: 'São Paulo, Brazil',
-  },
-  {
-    jobTitle: 'Senior Frontend Developer',
     company: 'Nubank',
     companyUrl: 'https://nubank.com',
     startDate: '2017-08-01',
