@@ -23,7 +23,7 @@ function Projects(props) {
   const renderFeatured = () => {
     const featured = [
       'Rhyolite',
-      'Alucard',
+      'Alucard Nocturne',
       'React Webext Template',
       'Retro Football',
     ]

@@ -10,8 +10,15 @@ const items = [
         icon: 'rhyolite',
       },
       {
-        title: 'Alucard',
-        description: 'One simple white theme.',
+        title: 'Alucard Nocturne',
+        description: 'One simple theme based on Alucard Nocturne',
+        url: 'https://github.com/edmolima/alucard',
+        active: true,
+        icon: 'alucard',
+      },
+      {
+        title: 'Alucard Nocturne for Obsidian',
+        description: 'One simple theme based on Alucard Nocturne for Obsidian',
         url: 'https://github.com/edmolima/alucard',
         active: true,
         icon: 'alucard',
