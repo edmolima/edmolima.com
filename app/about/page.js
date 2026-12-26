@@ -8,19 +8,23 @@ import { pageMetadata } from '../../lib/site'
 export const metadata = pageMetadata({
   title: 'About Edmo Lima, software engineer',
   description:
-    'Edmo Lima, a software engineer from Ceará, Brazil, on interfaces, architecture and how he works.',
+    'Edmo Lima, a software engineer from Ceará, Brazil, on systems, architecture and how he works.',
   path: '/about',
   og: 'about',
 })
 
 const beliefs = [
   {
-    title: 'The interface is part of the architecture.',
-    text: 'A slow screen or a confusing form often starts with a decision made far from it. I like to look at both ends before choosing.',
+    title: 'Simple is the hard part.',
+    text: 'Adding one more service is easy. I look for the design that needs fewer parts and still holds when the load grows.',
   },
   {
     title: 'Good architecture makes the next change easier.',
     text: 'I don’t try to guess the future. I try to leave code that the next person can change without fear.',
+  },
+  {
+    title: 'Failure is a normal case.',
+    text: 'Networks drop, messages arrive twice, people click again. A system should know what to do before that happens.',
   },
   {
     title: 'Small steps go further.',
@@ -47,14 +51,15 @@ export default function About() {
         <div>
           <h1>About</h1>
           <p>
-            I’m a software engineer from Ceará, Brazil. I started with Flash in
-            2009, and frontend is still where I feel at home: it’s where a
-            technical decision becomes something a person can feel.
+            I’m a software engineer from Ceará, Brazil, and I’ve been building
+            software since 2009. I like the problems that don’t fit in one
+            layer: a slow query that becomes a bad screen, or a business rule
+            spread over five services.
           </p>
           <p>
-            The problems I enjoy most sit between design and architecture. How a
-            design system grows, how a large frontend stays simple, how a screen
-            and an API come to agree.
+            Banks, credit and insurance taught me to respect data. A platform
+            with more than 100 million users taught me to respect scale. Both
+            taught me to prefer clear decisions over clever ones.
           </p>
           <p className="mute">
             I lived in Berlin for a while, and now I’m back in Fortaleza. Away

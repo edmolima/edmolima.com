@@ -2,11 +2,10 @@ import Link from 'next/link'
 import { formatDate, getAllPosts } from '../../lib/blog'
 import { pageMetadata } from '../../lib/site'
 
-const description =
-  'Notes on web development and architecture, in English and Portuguese.'
+const description = 'Notes on software engineering.'
 
 export const metadata = pageMetadata({
-  title: 'Articles by Edmo Lima on web development and architecture',
+  title: 'Articles by Edmo Lima on software engineering',
   description,
   path: '/articles',
   og: 'articles',
@@ -30,8 +29,7 @@ export default function Articles() {
               <span className="small">
                 <time dateTime={post.date}>
                   {formatDate(post.date, { day: 'numeric' })}
-                </time>{' '}
-                · {post.lang === 'pt-BR' ? 'Portuguese' : 'English'}
+                </time>
               </span>
             </Link>
           </li>

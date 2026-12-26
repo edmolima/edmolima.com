@@ -21,13 +21,13 @@ export default function Home() {
       <section className="intro">
         <h1>Edmo Lima is a software engineer in Fortaleza, Brazil</h1>
         <p>
-          I care about <em>the whole path of a product</em>, from what people
-          touch to the systems that answer.
+          I build <em>systems that stay simple as they grow</em>.
         </p>
         <p className="mute">
-          I started on the frontend and kept following the problems past the
-          browser. These days they are about data and AI, at{' '}
-          <a href="https://dataqore.ai">DataQore</a>.
+          Most of my work has been where mistakes are expensive: banking,
+          credit, insurance, and products used by millions of people. These days
+          I’m building <a href="https://dataqore.ai">DataQore</a>, which gives
+          AI the context of a company’s data.
         </p>
       </section>
 
