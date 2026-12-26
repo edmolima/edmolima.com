@@ -3,7 +3,7 @@
 import { Resend } from 'resend'
 import { isHuman } from '../../lib/turnstile'
 
-const FAILED = 'Something went wrong and your message was not sent. Try again later.'
+const FAILED = 'Your message was not sent because of a problem on my side. Try again later, or message me on LinkedIn.'
 
 const clean = (value, max) =>
   typeof value === 'string' ? value.trim().slice(0, max) : ''
@@ -17,7 +17,7 @@ export async function sendMessage(_previous, formData) {
   if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return {
       ok: false,
-      text: 'Fill in your name, a valid email and a message.',
+      text: 'Please fill in your name, a valid email and a message.',
       values,
     }
   }
@@ -25,7 +25,7 @@ export async function sendMessage(_previous, formData) {
   if (!(await isHuman(formData.get('cf-turnstile-response')))) {
     return {
       ok: false,
-      text: 'We could not confirm you are human, so your message was not sent. Please try again.',
+      text: 'I couldn’t confirm you’re human, so your message was not sent. Try again, or message me on LinkedIn.',
       values,
     }
   }
@@ -42,7 +42,7 @@ export async function sendMessage(_previous, formData) {
     })
     if (error) throw new Error(error.message)
 
-    return { ok: true, text: 'Message sent. Thanks for taking the time to write it.' }
+    return { ok: true, text: 'Message sent. Thank you for writing.' }
   } catch (error) {
     console.error('Contact email failed:', error.message)
     return { ok: false, text: FAILED, values }

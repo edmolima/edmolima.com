@@ -1,6 +1,6 @@
 ---
 title: High Order Components com React para iniciantes
-description: "Como dar novos poderes as suas funções e componentes utilizando composição e o conceito de High Order Functions / High Order Components."
+description: "O que são High Order Components, a partir do zero: funções como valores, aplicação parcial e composição."
 image: /static/img/posts/hoc.jpg
 date: "2018-12-05"
 canonical_url: "https://medium.com/creditas-tech/high-order-components-para-iniciantes-b4c80e054b7e"

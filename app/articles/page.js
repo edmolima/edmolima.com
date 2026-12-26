@@ -3,7 +3,7 @@ import { formatDate, getAllPosts } from '../../lib/blog'
 import { pageMetadata } from '../../lib/site'
 
 const description =
-  'Web development and software engineering, in English and Portuguese.'
+  'Notes on web development and architecture, in English and Portuguese.'
 
 export const metadata = pageMetadata({
   title: 'Articles',

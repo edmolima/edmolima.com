@@ -1,6 +1,6 @@
 ---
 title: Métodos do ciclo de vida de componentes ReactJS
-description: "Explorar os métodos do ciclo de vida em componentes ReactJS é essencial para compreender como gerenciar estados e efeitos em suas aplicações. Neste post, vamos analisar os principais métodos, suas utilidades e melhores práticas."
+description: "O que cada método do ciclo de vida faz, quando ele roda e em que situação usar."
 image: /static/img/posts/ciclo-de-vida-react.jpg
 canonical_url: https://medium.com/creditas-tech/m%C3%A9todos-do-ciclo-de-vida-de-componentes-reactjs-um-mergulho-profundo-332ed7b3b782
 date: "2017-09-19"

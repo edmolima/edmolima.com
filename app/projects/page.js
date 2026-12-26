@@ -2,7 +2,7 @@ import projects from '../../data/projects'
 import ProjectTitle from '../../components/ProjectTitle'
 import { pageMetadata } from '../../lib/site'
 
-const description = 'Side projects and open source work.'
+const description = 'Things I build in the open.'
 
 export const metadata = pageMetadata({
   title: 'Projects',
@@ -29,7 +29,7 @@ export default function Projects() {
           ))}
         </ul>
       ) : (
-        <p>New projects are on the way.</p>
+        <p>Nothing here yet. New projects are on the way.</p>
       )}
     </>
   )

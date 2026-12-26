@@ -6,7 +6,7 @@ import { pageMetadata } from '../lib/site'
 import ProjectTitle from '../components/ProjectTitle'
 
 export const metadata = pageMetadata({
-  description: 'Obsessed with building products that people love.',
+  description: 'Edmo Lima is a software engineer from Brazil who cares about the whole path of a product, from what people touch to the systems that answer.',
   path: '/',
   image: '/static/images/home-bw.jpg',
 })
@@ -20,15 +20,15 @@ export default function Home() {
       />
 
       <section className="intro">
-        <h1>Software engineer in Berlin</h1>
+        <h1>Software engineer in Fortaleza, Brazil</h1>
         <p>
-          Crafting <em>intuitive and beautiful interfaces</em>. I’m a web
-          engineer at <a href="https://onefootball.com">OneFootball</a>,
-          building interactive experiences for football enthusiasts.
+          I care about <em>the whole path of a product</em>, from what people
+          touch to the systems that answer.
         </p>
         <p className="mute">
-          Before that I held engineering roles at Favo, C6 Bank, Creditas and
-          Nubank. I started in 2009 with Flash, and I’m originally from Brazil.
+          I started on the frontend and kept following the problems past the
+          browser. These days they are about data and AI, at{' '}
+          <a href="https://dataqore.ai">DataQore</a>.
         </p>
       </section>
 
@@ -70,9 +70,10 @@ export default function Home() {
       <section>
         <h2>Connect</h2>
         <p className="mute">
-          Send me a message through the <Link href="/contact">contact page</Link>
-          , or find me on <a href="https://github.com/edmolima">GitHub</a> and{' '}
-          <a href="https://linkedin.com/in/edmolima">LinkedIn</a>.
+          If you’re thinking about any of this too, I’d like to hear from you.{' '}
+          <Link href="/contact">Write to me</Link>, or find me on{' '}
+          <a href="https://linkedin.com/in/edmolima">LinkedIn</a> and{' '}
+          <a href="https://github.com/edmolima">GitHub</a>.
         </p>
       </section>
     </div>

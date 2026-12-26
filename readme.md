@@ -52,7 +52,7 @@ In development, Turnstile uses Cloudflare's test keys. In production, the form r
 - `app`: pages, layout and global styles
 - `articles`: one Markdown file per post
 - `components`: header controls, quick menu and contact form
-- `data`: career, projects, talks and uses
+- `data`: projects, talks and uses
 - `lib`: Markdown pipeline, metadata and structured data
 - `public`: images and fonts
 

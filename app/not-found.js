@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <>
       <h1>Page not found</h1>
-      <p className="lead">This page doesn’t exist, or it has moved.</p>
+      <p className="lead">The link may be old, or the address may have a typo.</p>
       <Link className="plain" href="/">
         ← Back home
       </Link>

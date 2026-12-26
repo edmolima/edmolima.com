@@ -1,5 +1,5 @@
 ---
-description: "Serverless is considered a huge Lego construction. Add every piece you need, build fast, and hit the market as quickly as possible."
+description: "Why serverless suits a startup: pay only for what you use, and spend your time on the product."
 image: /static/img/posts/serverless.jpg
 date: "2019-08-07"
 title: "Serverless for startups: a quick way to build and validate your ideas"

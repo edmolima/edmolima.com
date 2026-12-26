@@ -2,7 +2,7 @@ import categories from '../../data/uses'
 import { pageMetadata } from '../../lib/site'
 
 const description =
-  'The software and hardware I use nowadays. This is a living document.'
+  'People often ask what I work with. This is the list.'
 
 export const metadata = pageMetadata({
   title: 'Uses',
