@@ -6,11 +6,10 @@
 
 ## Technology stack
 
-- **Styling:** [Stitches](https://stitches.dev/)
-- **Content:** [Markdown](https://daringfireball.net/projects/markdown/)
-- **Back-end:** [Next.js](https://nextjs.org/)
-- **Front-end:** [React](https://reactjs.org/)
-- **Animation:** [Framer](https://www.framer.com/docs/animation/)
+- **Framework:** [Next.js](https://nextjs.org/) (App Router) and [React](https://react.dev/)
+- **Styling:** plain CSS, in `app/globals.css`
+- **Content:** Markdown, highlighted at build time with [Shiki](https://shiki.style/)
+- **Email:** [Resend](https://resend.com/)
 - **Deployment:** [Vercel](https://vercel.com/)
 
 ## Running locally
@@ -39,48 +38,25 @@ npm install
 npm run dev
 ```
 
+The contact form needs two variables in `.env`: `RESEND_API_KEY` and `RESEND_DESTINATION_EMAIL`.
+
 ## File structure
 
-The basic file structure for the project is organized in the following way:
+- `app`: pages, layout and global styles
+- `articles`: one Markdown file per post
+- `components`: header controls, quick menu and contact form
+- `data`: career, projects, talks and uses
+- `lib`: Markdown pipeline, metadata and structured data
+- `public`: images and fonts
 
-```
-.
-|-- articles
-|-- components
-|-- data
-|-- layouts
-|-- lib
-|-- pages
-`-- public
-```
+### Article frontmatter
 
-### [articles](https://github.com/edmolima/edmolima.com/tree/master/articles)
-
-Here you'll find a list of markdown files for each post.
-
-### [components](https://github.com/edmolima/edmolima.com/tree/master/components)
-
-Here you'll find reusable blocks of React components.
-
-### [data](https://github.com/edmolima/edmolima.com/tree/master/data)
-
-Here you'll find JSON files that populates each section.
-
-### [layouts](https://github.com/edmolima/edmolima.com/tree/master/layouts)
-
-Here you'll find default templates for different pages.
-
-### [lib](https://github.com/edmolima/edmolima.com/tree/master/lib)
-
-Here you'll find a set of utilities.
-
-### [pages](https://github.com/edmolima/edmolima.com/tree/master/pages)
-
-Here you'll find all the main pages of the site.
-
-### [public](https://github.com/edmolima/edmolima.com/blob/master/public)
-
-Here you'll find all the CSS, images, and font files.
+| Field | Use |
+| --- | --- |
+| `title`, `description`, `date`, `image` | Required |
+| `lang` | `en` (default) or `pt-BR` |
+| `canonical_url` | Original URL, when first published in Creditas Tech |
+| `notice` | Optional note shown above the text |
 
 ## License
 

@@ -3,7 +3,9 @@ title: High Order Components com React para iniciantes
 description: "Como dar novos poderes as suas funções e componentes utilizando composição e o conceito de High Order Functions / High Order Components."
 image: /static/img/posts/hoc.jpg
 date: "2018-12-05"
-canonical_url: https://medium.com/creditas-tech/serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas-4890dbfe0bf3
+canonical_url: "https://medium.com/creditas-tech/high-order-components-para-iniciantes-b4c80e054b7e"
+lang: "pt-BR"
+notice: "Este artigo é de 2018. Hoje, hooks substituem boa parte dos usos de HOCs."
 ---
 
 ## Prefácio
@@ -331,6 +333,3 @@ Aqui estão alguns exercícios para solidificar sua compreensão de HOCs:
 - Escreva um HOC que fornece dados de uma API para o Componente Passado
 - Escreva um HOC que implemente <a href="https://facebook.github.io/react/docs/react-component.html#shouldcomponentupdate" target="_blank">shouldComponentUpdate</a><a href="https://facebook.github.io/react/docs/optimizing-performance.html#avoid-reconciliation" target="_blank">para evitar a reconciliação</a>
 - Escreva um HOC que use <a href="https://facebook.github.io/react/docs/react-api.html#react.children.toarray" target="_blank">React.Children.toArray</a> para ordenar as crianças passadas para o componente Passed.
-
-
-_Originally published in the [Creditas Tech](https://medium.com/creditas-tech/high-order-components-para-iniciantes-b4c80e054b7e)_
