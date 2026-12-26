@@ -1,8 +1,11 @@
 ---
-title: Serverless for Startups — A quick way to build and validate your ideas.
 description: "Serverless is considered a huge Lego construction. Add every piece you need, build fast, and hit the market as quickly as possible."
 image: /static/img/posts/serverless.jpg
 date: "2019-08-07"
+title: "Serverless for startups: a quick way to build and validate your ideas"
+canonical_url: "https://medium.com/creditas-tech/serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas-4890dbfe0bf3"
+lang: "en"
+notice: "This article is from 2019. Prices and services may have changed since then."
 ---
 
 Serverless is considered a huge Lego construction. Add every piece you need, build fast, and hit the market as quickly as possible.
@@ -62,5 +65,3 @@ This web application consists of 287 Lambda functions with almost 4 terabytes of
 In this case, the business focuses its efforts on where users receive the most value — that is, quality training — rather than on delivery infrastructure. In many ways, the transcoding and streaming mechanisms of these videos are mundane and commoditized, so the company has taken the smart step in delivering these processes to AWS.
 
 I am really excited about what serverless means for startups. As Rupert Murdoch said, “The world is changing very fast. The big will no longer defeat the little. The fast will beat the slow.” Serverless gives us the best chance to deliver quickly, use our limited resources to focus on our products, and use speed and agility to our advantage.
-
-_Originally published in the [Creditas Tech](https://medium.com/creditas-tech/serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas-4890dbfe0bf3)_
