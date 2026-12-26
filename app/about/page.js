@@ -57,9 +57,11 @@ export default function About() {
             spread over five services.
           </p>
           <p>
-            Banks, credit and insurance taught me to respect data. A platform
-            with more than 100 million users taught me to respect scale. Both
-            taught me to prefer clear decisions over clever ones.
+            I spent years building high-availability systems in fintech and
+            adtech: the kind that has to stay up and stay correct under millions
+            of requests. It taught me the thing that is easy to forget: getting
+            software to work once is not the hard part. Keeping it correct when
+            everything around it fails is.
           </p>
           <p className="mute">
             I lived in Berlin for a while, and now I’m back in Fortaleza. Away
