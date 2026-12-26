@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import beliefs from '../data/beliefs'
 import projects from '../data/projects'
 import { getArticles } from '../lib/articles'
 import { formatDate } from '../lib/blog'
@@ -33,6 +34,20 @@ export default async function Home() {
           I’m building <a href="https://dataqore.ai">DataQore</a>, which gives
           AI the context of a company’s data.
         </p>
+      </section>
+
+      <section>
+        <h2>What I believe</h2>
+        <ul className="list">
+          {beliefs.map(({ title, text }) => (
+            <li className="row belief" key={title}>
+              <div>
+                <span className="title">{title}</span>
+                <p>{text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {projects.length > 0 && (

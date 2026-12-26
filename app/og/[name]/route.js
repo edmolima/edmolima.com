@@ -37,7 +37,14 @@ export async function GET(_request, { params }) {
         fontFamily: 'Biotif',
       }}
     >
-      <div style={{ fontSize: 34 }}>Edmo Lima</div>
+      <div style={{ display: 'flex', alignItems: 'center', fontSize: 34 }}>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="#6c8cff">
+          <circle cx="12" cy="4.5" r="3.5" />
+          <circle cx="4" cy="18.4" r="3.5" />
+          <circle cx="20" cy="18.4" r="3.5" />
+        </svg>
+        <div style={{ marginLeft: 20 }}>Edmo Lima</div>
+      </div>
       <div style={{ fontSize: 72, lineHeight: 1.12, maxWidth: 1000 }}>
         {title}
       </div>

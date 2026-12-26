@@ -1,8 +1,9 @@
+import { Analytics } from '@vercel/analytics/next'
 import localFont from 'next/font/local'
 import { Newsreader } from 'next/font/google'
 import Link from 'next/link'
-import Analytics from '../components/Analytics'
 import CommandMenu from '../components/CommandMenu'
+import Mark from '../components/Mark'
 import NavLinks from '../components/NavLinks'
 import ThemeToggle from '../components/ThemeToggle'
 import { getAllPosts } from '../lib/blog'
@@ -76,6 +77,7 @@ export default function RootLayout({ children }) {
         <div className="page">
           <header className="header">
             <Link className="plain name" href="/">
+              <Mark />
               Edmo Lima
             </Link>
             <nav aria-label="Main">

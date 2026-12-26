@@ -5,7 +5,8 @@
   --mute: light-dark(#686868, #a3a3a1);
   --line: light-dark(#e4e4e2, #323231);
   --soft: light-dark(#f1f1ef, #242423);
-  --accent: light-dark(#5a43c9, #ab9dff);
+  --accent: light-dark(#002fa7, #6c8cff); /* same blues as the blog */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
   --serif: var(--font-newsreader), Georgia, serif;
   --sans: var(--font-biotif), system-ui, sans-serif;
   --mono: var(--font-fira), ui-monospace, monospace;
@@ -151,9 +152,28 @@ main {
   align-items: center;
   gap: 22px;
 }
-.theme {
-  width: 24px;
+.header .name {
+  gap: 9px;
+}
+.mark {
+  color: var(--accent);
+}
+.theme,
+.search {
+  min-width: 24px;
   justify-content: center;
+}
+.search svg {
+  display: none;
+}
+/* Without a keyboard, "⌘K" means nothing. */
+@media (hover: none), (max-width: 480px) {
+  .search svg {
+    display: block;
+  }
+  .keys {
+    display: none;
+  }
 }
 
 .footer {
@@ -206,6 +226,9 @@ main {
 }
 
 /* Ruled lists */
+.belief .title {
+  text-wrap: balance;
+}
 .list {
   padding: 0;
   list-style: none;
@@ -452,4 +475,58 @@ a.row:hover .title {
 }
 .menu p {
   padding: 12px;
+}
+
+/* Motion: short, only as an answer to the reader */
+@media (prefers-reduced-motion: no-preference) {
+  a,
+  button,
+  .title,
+  .item {
+    transition:
+      color 0.15s,
+      background-color 0.15s,
+      text-decoration-color 0.15s,
+      opacity 0.15s,
+      transform 0.15s var(--ease);
+  }
+  .mark {
+    transform-origin: 50% 57%;
+    transition: transform 0.5s var(--ease);
+  }
+  .name:hover .mark,
+  .name:focus-visible .mark {
+    transform: rotate(120deg);
+  }
+  .theme svg {
+    transition: transform 0.35s var(--ease);
+  }
+  :root[data-theme='light'] .theme svg {
+    transform: rotate(180deg);
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme]) .theme svg {
+      transform: rotate(180deg);
+    }
+  }
+  button:active {
+    transform: scale(0.96);
+  }
+  .menu[open] {
+    transition:
+      opacity 0.15s,
+      transform 0.15s var(--ease);
+  }
+  @starting-style {
+    .menu[open] {
+      opacity: 0;
+      transform: scale(0.98) translateY(-6px);
+    }
+  }
+}
+/* Pointing at one article quiets the others. */
+@media (hover: hover) {
+  .list:has(a.row:hover) a.row:not(:hover) {
+    opacity: 0.75;
+  }
 }

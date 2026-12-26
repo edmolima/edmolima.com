@@ -64,13 +64,26 @@ export default function CommandMenu({ items }) {
   return (
     <>
       <button
-        className="plain"
+        className="plain search"
         type="button"
         onClick={open}
-        aria-label="⌘K, open quick menu"
+        aria-label="Search, ⌘K"
         aria-keyshortcuts="Meta+K Control+K"
       >
-        ⌘K
+        <span className="keys">⌘K</span>
+        <svg
+          aria-hidden="true"
+          width="18"
+          height="18"
+          viewBox="0 0 18 18"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+        >
+          <circle cx="8" cy="8" r="5.5" />
+          <path d="m12.2 12.2 3.8 3.8" />
+        </svg>
       </button>
       <dialog
         ref={dialog}
