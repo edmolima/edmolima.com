@@ -6,7 +6,7 @@ import CommandMenu from '../components/CommandMenu'
 import NavLinks from '../components/NavLinks'
 import ThemeToggle from '../components/ThemeToggle'
 import { getAllPosts } from '../lib/blog'
-import { NAV, SITE_URL } from '../lib/site'
+import { BLOG_URL, NAV, SITE_URL } from '../lib/site'
 import './globals.css'
 
 const biotif = localFont({
@@ -51,6 +51,7 @@ export default function RootLayout({ children }) {
   const menuItems = [
     { href: '/', label: 'Home', kind: 'Page' },
     ...NAV.map(item => ({ ...item, kind: 'Page' })),
+    { href: BLOG_URL, label: 'Blog', kind: 'Site' },
     { href: '/contact', label: 'Contact', kind: 'Page' },
     { href: '/uses', label: 'Uses', kind: 'Page' },
     ...posts.map(post => ({

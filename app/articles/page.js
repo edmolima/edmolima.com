@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { formatDate, getAllPosts } from '../../lib/blog'
+import { getArticles } from '../../lib/articles'
+import { formatDate } from '../../lib/blog'
 import { pageMetadata } from '../../lib/site'
 
 const description = 'Notes on software engineering.'
@@ -11,15 +12,17 @@ export const metadata = pageMetadata({
   og: 'articles',
 })
 
-export default function Articles() {
+export default async function Articles() {
+  const articles = await getArticles()
+
   return (
     <>
       <h1>Articles</h1>
       <p className="lead">{description}</p>
       <ul className="list">
-        {getAllPosts().map(post => (
-          <li key={post.slug}>
-            <Link className="row entry" href={`/${post.slug}`}>
+        {articles.map(post => (
+          <li key={post.href}>
+            <Link className="row entry" href={post.href}>
               <span className="title" lang={post.lang}>
                 {post.title}
               </span>
@@ -30,6 +33,7 @@ export default function Articles() {
                 <time dateTime={post.date}>
                   {formatDate(post.date, { day: 'numeric' })}
                 </time>
+                {post.external && ' · blog.edmolima.com ↗'}
               </span>
             </Link>
           </li>

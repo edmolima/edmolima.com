@@ -1,13 +1,13 @@
-import { getAllPosts } from '../../lib/blog'
+import { getArticles } from '../../lib/articles'
 import { NAV, SITE_DESCRIPTION, SITE_URL } from '../../lib/site'
 
 export const dynamic = 'force-static'
 
-export function GET() {
+export async function GET() {
   const pages = NAV.map(({ href, label }) => `- [${label}](${SITE_URL}${href})`)
-  const articles = getAllPosts().map(
+  const articles = (await getArticles()).map(
     post =>
-      `- [${post.title}](${SITE_URL}/${post.slug}): ${post.description} (${post.date}, ${post.lang})`
+      `- [${post.title}](${new URL(post.href, SITE_URL)}): ${post.description} (${post.date}, ${post.lang})`
   )
 
   return new Response(

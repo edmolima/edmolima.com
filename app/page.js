@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import projects from '../data/projects'
-import { formatDate, getAllPosts } from '../lib/blog'
+import { getArticles } from '../lib/articles'
+import { formatDate } from '../lib/blog'
 import { homeJsonLd } from '../lib/json-ld'
 import { SITE_DESCRIPTION, pageMetadata } from '../lib/site'
 import JsonLd from '../components/JsonLd'
@@ -13,7 +14,9 @@ export const metadata = pageMetadata({
   og: 'home',
 })
 
-export default function Home() {
+export default async function Home() {
+  const articles = await getArticles()
+
   return (
     <div className="sections">
       <JsonLd data={homeJsonLd()} />
@@ -51,9 +54,9 @@ export default function Home() {
       <section>
         <h2>Articles</h2>
         <ul className="list">
-          {getAllPosts().map(post => (
-            <li key={post.slug}>
-              <Link className="row" href={`/${post.slug}`}>
+          {articles.slice(0, 5).map(post => (
+            <li key={post.href}>
+              <Link className="row" href={post.href}>
                 <span className="title" lang={post.lang}>
                   {post.title}
                 </span>
@@ -64,6 +67,11 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        {articles.length > 5 && (
+          <Link className="plain" href="/articles">
+            All articles →
+          </Link>
+        )}
       </section>
 
       <section>

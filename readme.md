@@ -51,7 +51,8 @@ In development, Turnstile uses Cloudflare's test keys. In production, the form r
 
 - `assets`: font for the social images
 - `app`: pages, layout and global styles
-- `articles`: one Markdown file per post
+- `articles`: one Markdown file per post kept on this site. New posts live on
+  blog.edmolima.com and are listed here from its RSS feed, refreshed hourly
 - `components`: header controls, quick menu and contact form
 - `data`: projects, talks and uses
 - `lib`: Markdown pipeline, metadata and structured data
