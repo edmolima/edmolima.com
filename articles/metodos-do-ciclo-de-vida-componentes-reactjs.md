@@ -1,8 +1,7 @@
 ---
 title: Métodos do ciclo de vida de componentes ReactJS
 description: "O que cada método do ciclo de vida faz, quando ele roda e em que situação usar."
-image: /static/img/posts/ciclo-de-vida-react.jpg
-canonical_url: https://medium.com/creditas-tech/m%C3%A9todos-do-ciclo-de-vida-de-componentes-reactjs-um-mergulho-profundo-332ed7b3b782
+original_url: https://medium.com/creditas-tech/m%C3%A9todos-do-ciclo-de-vida-de-componentes-reactjs-um-mergulho-profundo-332ed7b3b782
 date: "2017-09-19"
 lang: "pt-BR"
 notice: "Este artigo é de 2017. Alguns destes métodos foram descontinuados nas versões atuais do React."
@@ -39,7 +38,7 @@ O componente React, como qualquer outra coisa no mundo, passa pelas seguintes fa
 
 A seguinte imagem é a representação visual das fases e os métodos do ciclo de vida do React.
 
-<img alt="" width="1000" height="463" loading="eager" role="presentation" src="https://miro.medium.com/v2/resize:fit:2000/1*sn-ftowp0_VVRbeUAFECMA.png">
+<img src="/static/img/posts/react-lifecycle-diagram.png" width="2000" height="925" loading="lazy" decoding="async" alt="Diagrama das quatro fases de um componente React: inicialização, montagem, atualização e desmontagem, com os métodos chamados em cada uma">
 
 Para visualizar a implementação desses métodos do ciclo de vida, criaremos um aplicativo React de um player de música chamado Contra music player. Vamos começar nossa discussão sobre todas essas fases.
 
@@ -174,7 +173,7 @@ O resto dos métodos se comportam exatamente do mesmo jeito definido acima, em t
 - **render**
 - **componentDidUpdate**
 
-## 4 - Desmontagem
+### 4 - Desmontagem
 
 Nesta fase, o componente não é mais necessário e será desmontado do DOM. O método que se chama nesta fase é o seguinte:
 

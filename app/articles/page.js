@@ -6,10 +6,10 @@ const description =
   'Notes on web development and architecture, in English and Portuguese.'
 
 export const metadata = pageMetadata({
-  title: 'Articles',
+  title: 'Articles by Edmo Lima on web development and architecture',
   description,
   path: '/articles',
-  image: '/static/images/articles-bw.jpg',
+  og: 'articles',
 })
 
 export default function Articles() {

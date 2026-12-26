@@ -1,9 +1,8 @@
 ---
 title: High Order Components com React para iniciantes
 description: "O que são High Order Components, a partir do zero: funções como valores, aplicação parcial e composição."
-image: /static/img/posts/hoc.jpg
 date: "2018-12-05"
-canonical_url: "https://medium.com/creditas-tech/high-order-components-para-iniciantes-b4c80e054b7e"
+original_url: "https://medium.com/creditas-tech/high-order-components-para-iniciantes-b4c80e054b7e"
 lang: "pt-BR"
 notice: "Este artigo é de 2018. Hoje, hooks substituem boa parte dos usos de HOCs."
 ---

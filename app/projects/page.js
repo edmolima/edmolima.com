@@ -4,12 +4,16 @@ import { pageMetadata } from '../../lib/site'
 
 const description = 'Things I build in the open.'
 
-export const metadata = pageMetadata({
-  title: 'Projects',
+export const metadata = {
+  ...pageMetadata({
+  title: 'Projects by Edmo Lima',
   description,
   path: '/projects',
-  image: '/static/images/projects-bw.jpg',
-})
+  og: 'projects',
+}),
+  // An empty page has nothing to offer in search results.
+  robots: { index: projects.length > 0 },
+}
 
 export default function Projects() {
   return (

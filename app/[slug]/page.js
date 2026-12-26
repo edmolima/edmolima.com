@@ -5,7 +5,9 @@ import {
   getPost,
   markdownToHtml,
 } from '../../lib/blog'
-import { SITE_URL, pageMetadata } from '../../lib/site'
+import JsonLd from '../../components/JsonLd'
+import { articleJsonLd } from '../../lib/json-ld'
+import { pageMetadata } from '../../lib/site'
 
 // Unknown slugs return a real 404 instead of rendering on demand.
 export const dynamicParams = false
@@ -16,22 +18,14 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const post = getPost((await params).slug)
-  const metadata = pageMetadata({
-    title: post.title,
+
+  return pageMetadata({
+    title: `${post.title} // Edmo Lima`,
     description: post.description,
     path: `/${post.slug}`,
-    image: post.image,
+    og: post.slug,
+    article: post,
   })
-
-  return {
-    ...metadata,
-    alternates: { canonical: post.canonical_url ?? `/${post.slug}` },
-    openGraph: {
-      ...metadata.openGraph,
-      type: 'article',
-      publishedTime: post.date,
-    },
-  }
 }
 
 export default async function Article({ params }) {
@@ -42,34 +36,23 @@ export default async function Article({ params }) {
       ? 'Publicado originalmente em'
       : 'Originally published in'
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
-    headline: post.title,
-    description: post.description,
-    datePublished: post.date,
-    inLanguage: post.lang,
-    image: `${SITE_URL}${post.image}`,
-    url: `${SITE_URL}/${post.slug}`,
-    author: { '@type': 'Person', name: 'Edmo Lima', url: SITE_URL },
-  }
-
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={articleJsonLd(post)} />
       <article className="post" lang={post.lang}>
         <h1>{post.title}</h1>
         <p className="small">
+          <Link href="/about" rel="author">
+            Edmo Lima
+          </Link>{' '}
+          ·{' '}
           <time dateTime={post.date}>
             {formatDate(post.date, { lang: post.lang, day: 'numeric' })}
           </time>
-          {post.canonical_url && (
+          {post.original_url && (
             <>
               {' '}
-              · {published} <a href={post.canonical_url}>Creditas Tech</a>
+              · {published} <a href={post.original_url}>Creditas Tech</a>
             </>
           )}
         </p>

@@ -92,16 +92,16 @@ export default function RootLayout({ children }) {
               <Link className="plain" href="/uses">
                 Uses
               </Link>
-              <a className="plain" href="https://github.com/edmolima">
+              <a className="plain" rel="me" href="https://github.com/edmolima">
                 GitHub
               </a>
-              <a className="plain" href="https://linkedin.com/in/edmolima">
+              <a className="plain" rel="me" href="https://linkedin.com/in/edmolima">
                 LinkedIn
               </a>
-              <a className="plain" href="https://twitter.com/soedmo">
+              <a className="plain" rel="me" href="https://twitter.com/soedmo">
                 Twitter
               </a>
-              <a className="plain" href="https://instagram.com/soedmo_">
+              <a className="plain" rel="me" href="https://instagram.com/soedmo_">
                 Instagram
               </a>
             </nav>

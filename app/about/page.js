@@ -1,14 +1,16 @@
 import Image from 'next/image'
 import talks from '../../data/talks'
 import avatar from '../../public/static/images/avatar.jpg'
+import JsonLd from '../../components/JsonLd'
+import { aboutJsonLd } from '../../lib/json-ld'
 import { pageMetadata } from '../../lib/site'
 
 export const metadata = pageMetadata({
-  title: 'About',
+  title: 'About Edmo Lima, software engineer',
   description:
     'Edmo Lima, a software engineer from Ceará, Brazil, on interfaces, architecture and how he works.',
   path: '/about',
-  image: '/static/images/about-bw.jpg',
+  og: 'about',
 })
 
 const beliefs = [
@@ -33,12 +35,14 @@ const beliefs = [
 export default function About() {
   return (
     <div className="sections">
+      <JsonLd data={aboutJsonLd()} />
       <section className="about">
         <Image
           src={avatar}
           alt="Edmo smiling in a beanie by the river, with Tower Bridge behind"
           sizes="250px"
           preload
+          fetchPriority="high"
         />
         <div>
           <h1>About</h1>

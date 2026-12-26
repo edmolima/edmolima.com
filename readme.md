@@ -49,6 +49,7 @@ In development, Turnstile uses Cloudflare's test keys. In production, the form r
 
 ## File structure
 
+- `assets`: font for the social images
 - `app`: pages, layout and global styles
 - `articles`: one Markdown file per post
 - `components`: header controls, quick menu and contact form
@@ -60,9 +61,10 @@ In development, Turnstile uses Cloudflare's test keys. In production, the form r
 
 | Field | Use |
 | --- | --- |
-| `title`, `description`, `date`, `image` | Required |
+| `title`, `description`, `date` | Required |
 | `lang` | `en` (default) or `pt-BR` |
-| `canonical_url` | Original URL, when first published in Creditas Tech |
+| `updated` | Date of the last relevant change to the text |
+| `original_url` | Where it was first published, in Creditas Tech |
 | `notice` | Optional note shown above the text |
 
 ## License

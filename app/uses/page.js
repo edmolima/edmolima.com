@@ -5,10 +5,10 @@ const description =
   'People often ask what I work with. This is the list.'
 
 export const metadata = pageMetadata({
-  title: 'Uses',
+  title: 'Uses: the tools Edmo Lima works with',
   description,
   path: '/uses',
-  image: '/static/images/uses-bw.jpg',
+  og: 'uses',
 })
 
 export default function Uses() {

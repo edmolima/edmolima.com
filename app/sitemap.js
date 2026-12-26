@@ -6,9 +6,9 @@ export default function sitemap() {
 
   return [
     ...pages.map(path => ({ url: `${SITE_URL}${path}` })),
-    ...getAllPosts().map(({ slug, date }) => ({
+    ...getAllPosts().map(({ slug, date, updated }) => ({
       url: `${SITE_URL}/${slug}`,
-      lastModified: date,
+      lastModified: updated ?? date,
     })),
   ]
 }

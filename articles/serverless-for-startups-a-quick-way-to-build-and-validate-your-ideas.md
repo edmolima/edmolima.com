@@ -1,9 +1,8 @@
 ---
 description: "Why serverless suits a startup: pay only for what you use, and spend your time on the product."
-image: /static/img/posts/serverless.jpg
 date: "2019-08-07"
 title: "Serverless for startups: a quick way to build and validate your ideas"
-canonical_url: "https://medium.com/creditas-tech/serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas-4890dbfe0bf3"
+original_url: "https://medium.com/creditas-tech/serverless-for-startups-a-quick-way-to-build-and-validate-your-ideas-4890dbfe0bf3"
 lang: "en"
 notice: "This article is from 2019. Prices and services may have changed since then."
 ---
@@ -46,11 +45,11 @@ Serverless is evolving rapidly; it has become a federation of different managed 
 
 These services are like Lego. If you break your technology product down into a flowchart, you can find out which Lego pieces you need to perform each step. For example, a very simple service that retrieves user orders and receipts might look like this:
 
-<img alt="" class="bh le na c" width="1000" height="264" loading="eager" role="presentation" src="https://miro.medium.com/v2/resize:fit:2000/0*9nlZd8tJtd2laJ-e">
+<img src="/static/img/posts/serverless-order-flow.png" width="1254" height="330" loading="lazy" decoding="async" alt="Flowchart: an authenticated user sees their order history and requests a receipt, which returns as a PDF; otherwise they see the login">
 
 The mapping of these steps in AWS tools could be modeled as follows:
 
-<img alt="" class="bh le na c" width="1000" height="563" loading="eager" role="presentation" src="https://miro.medium.com/v2/resize:fit:2000/1*1uZXx8pNIlKNmum2eQPj-g.png">
+<img src="/static/img/posts/serverless-aws-architecture.png" width="1920" height="1080" loading="lazy" decoding="async" alt="The same flow on AWS: API Gateway authorizes the user with Cognito, one Lambda queries orders in DynamoDB and another fetches the PDF receipt from S3">
 
 Identifying the events known as triggers for things to happen and where information is stored or managed are the first steps to breaking down tasks. In most early diagrams, the steps tend to be very rough (for example, “Find user recommendations”), but subsequent iterations can split exact functionality, simplifying serverless conversion.
 

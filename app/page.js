@@ -1,26 +1,25 @@
 import Link from 'next/link'
 import projects from '../data/projects'
 import { formatDate, getAllPosts } from '../lib/blog'
-import { getPersonJsonLd } from '../lib/json-ld'
-import { pageMetadata } from '../lib/site'
+import { homeJsonLd } from '../lib/json-ld'
+import { SITE_DESCRIPTION, pageMetadata } from '../lib/site'
+import JsonLd from '../components/JsonLd'
 import ProjectTitle from '../components/ProjectTitle'
 
 export const metadata = pageMetadata({
-  description: 'Edmo Lima is a software engineer from Brazil who cares about the whole path of a product, from what people touch to the systems that answer.',
+  title: 'Edmo Lima, software engineer in Fortaleza, Brazil',
+  description: SITE_DESCRIPTION,
   path: '/',
-  image: '/static/images/home-bw.jpg',
+  og: 'home',
 })
 
 export default function Home() {
   return (
     <div className="sections">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getPersonJsonLd()) }}
-      />
+      <JsonLd data={homeJsonLd()} />
 
       <section className="intro">
-        <h1>Software engineer in Fortaleza, Brazil</h1>
+        <h1>Edmo Lima is a software engineer in Fortaleza, Brazil</h1>
         <p>
           I care about <em>the whole path of a product</em>, from what people
           touch to the systems that answer.
