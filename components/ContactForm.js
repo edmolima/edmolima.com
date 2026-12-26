@@ -2,6 +2,7 @@
 
 import { useActionState } from 'react'
 import { sendMessage } from '../app/contact/actions'
+import Turnstile from './Turnstile'
 
 export default function ContactForm() {
   const [state, action, pending] = useActionState(sendMessage, null)
@@ -40,9 +41,12 @@ export default function ContactForm() {
           required
         />
       </label>
-      <button type="submit" disabled={pending}>
-        {pending ? 'Sending…' : 'Send message'}
-      </button>
+      <div>
+        <Turnstile attempt={state} />
+        <button type="submit" disabled={pending}>
+          {pending ? 'Sending…' : 'Send message'}
+        </button>
+      </div>
       <p role="status">{state?.text}</p>
     </form>
   )

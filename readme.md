@@ -38,7 +38,14 @@ npm install
 npm run dev
 ```
 
-The contact form needs two variables in `.env`: `RESEND_API_KEY` and `RESEND_DESTINATION_EMAIL`.
+The contact form needs these variables:
+
+| Variable | Use |
+| --- | --- |
+| `RESEND_API_KEY`, `RESEND_DESTINATION_EMAIL` | Sending the email |
+| `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Spam protection with [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) |
+
+In development, Turnstile uses Cloudflare's test keys. In production, the form refuses every message until both keys are set. The site key is read at build time, so redeploy after changing it.
 
 ## File structure
 

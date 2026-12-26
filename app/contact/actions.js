@@ -1,6 +1,7 @@
 'use server'
 
 import { Resend } from 'resend'
+import { isHuman } from '../../lib/turnstile'
 
 const FAILED = 'Something went wrong and your message was not sent. Try again later.'
 
@@ -17,6 +18,14 @@ export async function sendMessage(_previous, formData) {
     return {
       ok: false,
       text: 'Fill in your name, a valid email and a message.',
+      values,
+    }
+  }
+
+  if (!(await isHuman(formData.get('cf-turnstile-response')))) {
+    return {
+      ok: false,
+      text: 'We could not confirm you are human, so your message was not sent. Please try again.',
       values,
     }
   }
