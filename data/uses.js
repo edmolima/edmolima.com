@@ -3,9 +3,9 @@ const categories = [
     name: 'Desk',
     items: [
       {
-        title: 'MacBook Pro (13", 2021)',
-        description: 'M1 chip, 32 GB of RAM and 1 TB of storage.',
-        url: 'https://tinyurl.com/4n2k4ffh',
+        title: 'MacBook Air (13", M3, 2024)',
+        description: 'M3 chip, 24 GB of memory and 512 GB of storage.',
+        url: 'https://support.apple.com/en-us/118551',
       },
       {
         title: 'Logitech MX Master 3S',
