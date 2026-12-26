@@ -24,7 +24,8 @@ export default async function Home() {
       <section className="intro">
         <h1>Edmo Lima is a software engineer in Fortaleza, Brazil</h1>
         <p>
-          I build <em>systems that stay simple as they grow</em>.
+          I build software for the age of AI:{' '}
+          <em>intelligent systems you can rely on</em>.
         </p>
         <p className="mute">
           Most of my work has been where mistakes are expensive: banking,
