@@ -52,16 +52,16 @@ export default function About() {
           <h1>About</h1>
           <p>
             I’m a software engineer from Ceará, Brazil, and I’ve been building
-            software since 2009. I like the problems that don’t fit in one
+            software since 2011. I like the problems that don’t fit in one
             layer: a slow query that becomes a bad screen, or a business rule
             spread over five services.
           </p>
           <p>
             I spent years building high-availability systems in fintech and
-            adtech: the kind that has to stay up and stay correct under millions
-            of requests. It taught me the thing that is easy to forget: getting
-            software to work once is not the hard part. Keeping it correct when
-            everything around it fails is.
+            consumer products: the kind that has to stay up and stay correct
+            under millions of requests. It taught me the thing that is easy to
+            forget: getting software to work once is not the hard part. Keeping
+            it correct when everything around it fails is.
           </p>
           <p className="mute">
             I lived in Berlin for a while, and now I’m back in Fortaleza. Away
