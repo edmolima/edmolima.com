@@ -88,9 +88,9 @@ export default function About() {
         <h2>Along the way</h2>
         <p className="mute">
           I’m building <a href="https://dataqore.ai">DataQore</a>, which
-          connects company data to AI. I learned a lot of what’s on this page at
-          OneFootball, Favo, Creditas, Nubank and Locaweb. The full history is
-          on <a href="https://linkedin.com/in/edmolima">LinkedIn</a>.
+          connects company data to AI. Before that, Nubank, OneFootball and
+          Creditas. The full history is on{' '}
+          <a href="https://linkedin.com/in/edmolima">LinkedIn</a>.
         </p>
       </section>
 
