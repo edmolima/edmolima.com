@@ -101,7 +101,7 @@ export default function RootLayout({ children }) {
               <a className="plain" rel="me" href="https://linkedin.com/in/edmolima">
                 LinkedIn
               </a>
-              <a className="plain" rel="me" href="https://twitter.com/soedmo">
+              <a className="plain" rel="me" href="https://x.com/typedmo">
                 Twitter
               </a>
               <a className="plain" rel="me" href="https://instagram.com/soedmo_">
